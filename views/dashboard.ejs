@@ -1,0 +1,43 @@
+<%- include('partials/header') %>
+
+<div class="p-5 mb-4 bg-light rounded-3 shadow-sm">
+    <div class="container-fluid py-3">
+        <h1 class="display-5 fw-bold">Welcome, <%= username %>!</h1>
+        <p class="col-md-8 fs-4">This is your dashboard. Manage your account and view your gallery from here.</p>
+        <a href="/gallery" class="btn btn-primary btn-lg">
+            <i class="bi bi-images"></i> Go to Gallery
+        </a>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 border-primary">
+            <div class="card-body text-center">
+                <i class="bi bi-shield-lock fs-1 text-primary"></i>
+                <h5 class="card-title mt-2">Secure Account</h5>
+                <p class="card-text">Your password is securely hashed using Bcrypt.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-success">
+            <div class="card-body text-center">
+                <i class="bi bi-phone fs-1 text-success"></i>
+                <h5 class="card-title mt-2">Responsive Design</h5>
+                <p class="card-text">Optimized for mobile, tablet, and desktop screens.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-warning">
+            <div class="card-body text-center">
+                <i class="bi bi-database fs-1 text-warning"></i>
+                <h5 class="card-title mt-2">MySQL Backend</h5>
+                <p class="card-text">Fast and reliable data storage with connection pooling.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('partials/footer') %>
